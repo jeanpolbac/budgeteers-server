@@ -30,3 +30,6 @@ build/
 
 ### Julian Properties ###
 src/main/resources/application-julian.properties
+
+# Build output
+target/
